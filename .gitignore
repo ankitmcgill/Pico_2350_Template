@@ -50,3 +50,9 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# Ignore All Files in Build Subdir Except .gitkeep
+# So That Emoty Subdir build Can Be Tracked By Git
+!build/
+build/*
+!/build/.gitkeep
